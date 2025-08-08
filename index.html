@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Trang cá nhân của Hồ Lâm Minh Thái - Sinh viên IT tại đại học NTT">
+    <link rel="stylesheet" href="style.css" />
+    <title>Hồ Lâm Minh Thái - Portfolio</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Skip to content link for screen readers -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Progress Bar -->
+    <div class="progress-bar" id="progressBar" role="progressbar" aria-label="Tiến độ cuộn trang"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Menu chính">
+        <div class="nav-container">
+            <div class="logo">Profile cá nhân</div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link" aria-label="Trang chủ">Trang chủ</a></li>
+                <li><a href="#about" class="nav-link" aria-label="Giới thiệu">Giới thiệu</a></li>
+                <li><a href="#skills" class="nav-link" aria-label="Sở thích">Sở Thích</a></li>
+                <li><a href="#projects" class="nav-link" aria-label="Dự án">Dự án</a></li>
+                <li><a href="#contact" class="nav-link" aria-label="Liên hệ">Liên hệ</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menu mobile" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Social Media Sidebar -->
+    <div class="social-links">
+        <a href="https://www.facebook.com/minhthai.holam/?locale=vi_VN" 
+           class="social-link" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           aria-label="Facebook">
+            <i class="fab fa-facebook-f" aria-hidden="true"></i>
+        </a>
+        <a href="https://discord.com/invite/zxPTbxBZ" 
+           class="social-link" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           aria-label="Discord">
+            <i class="fab fa-discord" aria-hidden="true"></i>
+        </a>
+        <a href="https://github.com/Thai-ne910" 
+           class="social-link" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           aria-label="GitHub">
+            <i class="fab fa-github" aria-hidden="true"></i>
+        </a>
+        <a href="https://www.tiktok.com/@j1nne09" 
+           class="social-link" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           aria-label="TikTok">
+            <i class="fab fa-tiktok" aria-hidden="true"></i>
+        </a>
+    </div>
+
+    <main id="main-content">
+        <section class="hero section" id="home" aria-label="Trang chủ">
+        <div class="hero-content">
+            <div class="hero-avatar">
+                    <img src="https://media1.tenor.com/m/hIib8yDDfnUAAAAd/acheron-nom-nom.gif" 
+                         alt="Avatar của Hồ Lâm Minh Thái" 
+                         class="profile-pic" 
+                         style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">
+            </div>  
+            <h1>Hồ Lâm Minh Thái</h1>
+            <p class="subtitle">Nttu Dev</p>
+            <p class="description">
+                Chào mừng đến với trang cá nhân của tôi! Tôi là sinh viên trường đại học NTT | ban IT.
+            </p>
+            <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary nav-link" aria-label="Xem các dự án">
+                        <i class="fas fa-eye" aria-hidden="true"></i>
+                    Xem dự án
+                </a>
+                    <a href="#contact" class="btn btn-secondary nav-link" aria-label="Liên hệ với tôi">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                    Liên hệ
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phần giới thiệu -->
+        <section class="section about" id="about" aria-label="Giới thiệu">
+        <h2 class="section-title" data-aos="fade-up">Giới thiệu về tôi</h2>
+        <div class="about-content" data-aos="fade-up" data-aos-delay="200">
+            <div class="about-text">
+                <p>
+                    Tôi là sinh viên năm 3 trường đại học NTT, chuyên ngành Công nghệ thông tin.
+
+                    Tôi thích chơi game và những đồ công nghệ về game.
+                </p>
+                <p>
+                    Tôi là chàng béo, quê miền Tây.
+                </p>
+            </div>
+            <div class="about-stats">
+                <div class="stat-item">
+                    <span class="stat-number">15+</span>
+                    <span class="stat-label">Dự án học tập</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">3</span>
+                    <span class="stat-label">Năm đại học</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">4+</span>
+                    <span class="stat-label">Ngôn ngữ lập trình đã học</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">2+</span>
+                    <span class="stat-label">Chứng chỉ</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--  Phần kĩ năng -->
+        <section class="section skills" id="skills" aria-label="Sở thích">
+    <h2 class="section-title" data-aos="fade-up">Sở thích</h2>
+    <div class="skills-grid" data-aos="fade-up" data-aos-delay="200">
+        <div class="skill-category">
+                    <h3><i class="fas fa-gamepad" aria-hidden="true"></i> Chơi game</h3>
+            <div class="skill-item">
+                <span>Game hành động</span>
+                        <div class="skill-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+                    <div class="skill-progress" data-width="95%"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <span>Game chiến thuật</span>
+                        <div class="skill-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                    <div class="skill-progress" data-width="85%"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="skill-category">
+                    <h3><i class="fas fa-book-open" aria-hidden="true"></i> Đọc truyện & novel</h3>
+            <div class="skill-item">
+                <span>Truyện tranh (manga/manhwa)</span>
+                        <div class="skill-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                    <div class="skill-progress" data-width="90%"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <span>Light novel / web novel</span>
+                        <div class="skill-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100">
+                    <div class="skill-progress" data-width="88%"></div>
+                </div>
+            </div>
+        </div>
+
+       <div class="skill-category">
+                    <h3><i class="fas fa-bed" aria-hidden="true"></i> Ngủ</h3>
+    <div class="skill-item">
+        <span>Ngủ trưa thần thánh</span>
+                        <div class="skill-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+            <div class="skill-progress" data-width="90%"></div>
+        </div>
+    </div>
+    <div class="skill-item">
+        <span>Ngủ lấy sức để chơi tiếp</span>
+                        <div class="skill-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+            <div class="skill-progress" data-width="100%"></div>
+                        </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Phần dự án -->
+        <section class="section projects" id="projects" aria-label="Dự án">
+        <h2 class="section-title" data-aos="fade-up">Dự án đang hoàn thiện</h2>
+        <div class="projects-grid" data-aos="fade-up" data-aos-delay="200">
+                <article class="project-card">
+                <div class="project-image">
+                        <img src="hangman.svg" alt="Hangman" style="width:80px; height:80px;">
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Hang Games</h3>
+                    <p class="project-description">
+                        Trò chơi Hangman với 2 chức năng random và nhập từ.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Css</span>
+                        <span class="tech-tag">Js</span>
+                        <span class="tech-tag">HTML</span>                      
+                    </div>
+                    <div class="project-links">
+                            <a href="https://thai-ne910.github.io/viper09.github.io/" 
+                               class="project-link" 
+                               target="_blank" 
+                               rel="noopener noreferrer"
+                               aria-label="Xem demo Hang Games">
+                                <i class="fas fa-external-link-alt" aria-hidden="true"></i> Live Demo
+                            </a>
+                            <a href="https://github.com/Thai-ne910/viper09.github.io" 
+                               class="project-link" 
+                               target="_blank" 
+                               rel="noopener noreferrer"
+                               aria-label="Xem source code Hang Games">
+                                <i class="fab fa-github" aria-hidden="true"></i> Source Code
+                            </a>
+                    </div>
+                </div>
+                </article>
+
+                <article class="project-card">
+                <div class="project-image">
+                        <img src="task.svg" alt="Hangman" style="width:80px; height:80px;">
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Task Management App</h3>
+                    <p class="project-description">
+                        Ứng dụng quản lý công việc với tính năng cơ bản.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Css</span>
+                        <span class="tech-tag">Js</span>
+                        <span class="tech-tag">HTML</span>                        
+                    </div>
+                    <div class="project-links">
+                            <a href="https://thai-ne910.github.io/jintae.git.io/" 
+                               target="_blank" 
+                               class="project-link"
+                               rel="noopener noreferrer"
+                               aria-label="Xem demo Task Management App">
+                                <i class="fas fa-external-link-alt" aria-hidden="true"></i> Live Demo
+                            </a>
+                            <a href="https://github.com/Thai-ne910/jintae.git.io" 
+                               target="_blank" 
+                               class="project-link"
+                               rel="noopener noreferrer"
+                               aria-label="Xem source code Task Management App">
+                                <i class="fab fa-github" aria-hidden="true"></i> Source Code
+                        </a>
+                    </div>
+                </div>
+                </article>
+
+                <article class="project-card">
+                <div class="project-image">
+                        <img src="piano.svg" alt="Piano" style="width:80px; height:80px;">
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Piano Playable</h3>
+                    <p class="project-description">
+                        Demo-Piano với các chức năng cơ bản, thân thiện.
+                    </p>
+                    <div class="project-tech">                      
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">JS</span>
+                    </div>
+                    <div class="project-links">
+                            <a href="https://thai-ne910.github.io/viper.github.io/" 
+                               class="project-link" 
+                               target="_blank" 
+                               rel="noopener noreferrer"
+                               aria-label="Xem demo Piano Playable">
+                                <i class="fas fa-external-link-alt" aria-hidden="true"></i> Live Demo
+                            </a>
+                            <a href="https://github.com/Thai-ne910/viper.github.io" 
+                               class="project-link" 
+                               target="_blank" 
+                               rel="noopener noreferrer"
+                               aria-label="Xem source code Piano Playable">
+                                <i class="fab fa-github" aria-hidden="true"></i> Source Code
+                            </a>
+                    </div>
+                </div>
+                </article>
+        </div>
+    </section>
+
+    <!-- Phần liên hệ -->
+        <section class="section contact" id="contact" aria-label="Liên hệ">
+        <h2 class="section-title" data-aos="fade-up">Liên hệ với tôi</h2>
+        <div class="contact-content" data-aos="fade-up" data-aos-delay="200">
+            <div class="contact-info">
+                <div class="contact-item">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                    <div>
+                        <strong>Gmail</strong>
+                        <p>holamminhthai25@gmail.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                        <i class="fas fa-phone" aria-hidden="true"></i>
+                    <div>
+                        <strong>Điện thoại</strong>
+                        <p>+84 937 620 910</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                    <div>
+                        <strong>Địa chỉ</strong>
+                        <p>21 đường 52, Quận 2, thành phố Thủ Đức.</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                        <i class="fab fa-linkedin" aria-hidden="true"></i>
+                    <div>
+                        <strong>LinkedIn</strong>
+                        <p>linkedin.com/in/jinne09</p>
+                    </div>
+                </div>
+            </div>
+            
+                <form class="contact-form" id="contactForm" aria-label="Form liên hệ">
+                <div class="form-group">
+                    <label for="name">Họ và tên</label>
+                        <input type="text" id="name" name="name" required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="subject">Chủ đề</label>
+                        <input type="text" id="subject" name="subject" required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="message">Tin nhắn</label>
+                        <textarea id="message" name="message" required aria-required="true"></textarea>
+                </div>
+                    <button type="submit" class="btn btn-primary" aria-label="Gửi tin nhắn">
+                        <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                    Gửi tin nhắn
+                </button>
+            </form>
+        </div>
+    </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="script.js"></script>
+    
+
+    </body>
+</html>
